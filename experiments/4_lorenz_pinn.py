@@ -4,12 +4,11 @@ import jax
 import jax.numpy as jnp
 import optax
 from jaxtyping import PRNGKeyArray
-
-from chaos_pinns.collocation import UniformCollocationSampler
-from chaos_pinns.dataloading import TrainLoader, ValidationLoader
-from chaos_pinns.models import MLP
-from chaos_pinns.odes import InitialValueProblem, Lorenz
-from chaos_pinns.training import Model, train_pinn
+from pinnster.collocation import UniformCollocationSampler
+from pinnster.dataloading import TrainLoader, ValidationLoader
+from pinnster.model import MLP
+from pinnster.ode import InitialValueProblem, Lorenz
+from pinnster.training import Model, train_pinn
 
 
 @dataclass

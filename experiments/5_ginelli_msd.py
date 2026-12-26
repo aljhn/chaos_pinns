@@ -1,8 +1,7 @@
 import diffrax as dfx
 import jax
 import jax.numpy as jnp
-
-from chaos_pinns.odes import MassSpringDamper
+from pinnster.ode import MassSpringDamper
 
 
 def main():

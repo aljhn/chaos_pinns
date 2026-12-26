@@ -9,12 +9,11 @@ import matplotlib.pyplot as plt
 import numpy as np
 import optax
 from jaxtyping import Array, Float, PRNGKeyArray
-
-from chaos_pinns.collocation import UniformCollocationSampler
-from chaos_pinns.dataloading import TrainLoader, ValidationLoader
-from chaos_pinns.models import MLP
-from chaos_pinns.odes import InitialValueProblem, Lorenz
-from chaos_pinns.training import Model, train_pinn
+from pinnster.collocation import UniformCollocationSampler
+from pinnster.dataloading import TrainLoader, ValidationLoader
+from pinnster.model import MLP
+from pinnster.ode import InitialValueProblem, Lorenz
+from pinnster.training import Model, train_pinn
 
 
 @dataclass
@@ -399,7 +398,7 @@ def main():
     x0 = jnp.array([config.x0_1, config.x0_2, config.x0_3])
     system = Lorenz(x0, config.t0, config.t1, config.sigma, config.rho, config.beta)
 
-    t_all, x_all, Q_all, V_all, lyapunov_exponents = get_lyapunov_forward(config, system)
+    t_all, x_all, Q_all, V_all, lyapunov_exponents = get_lyapunov_stuff(config, system)
     exit()
 
     filename = "lorenz.npz"

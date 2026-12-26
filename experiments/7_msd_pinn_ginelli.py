@@ -6,12 +6,11 @@ import jax.numpy as jnp
 import matplotlib.pyplot as plt
 import optax
 from jaxtyping import Array, Float, PRNGKeyArray
-
-from chaos_pinns.collocation import UniformCollocationSampler
-from chaos_pinns.dataloading import TrainLoader, ValidationLoader
-from chaos_pinns.models import MLP, MLPWithNormalizedTime
-from chaos_pinns.odes import InitialValueProblem, MassSpringDamper
-from chaos_pinns.training import Model, train_pinn
+from pinnster.collocation import UniformCollocationSampler
+from pinnster.dataloading import TrainLoader, ValidationLoader
+from pinnster.model import MLP, MLPWithNormalizedTime
+from pinnster.ode import InitialValueProblem, MassSpringDamper
+from pinnster.training import Model, train_pinn
 
 
 @dataclass

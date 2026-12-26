@@ -1,8 +1,7 @@
 import diffrax as dfx
 import jax
 import jax.numpy as jnp
-
-from chaos_pinns.odes import Lorenz
+from pinnster.ode import Lorenz
 
 
 def main():

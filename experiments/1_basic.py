@@ -3,10 +3,9 @@ from dataclasses import dataclass
 import jax
 import jax.numpy as jnp
 import optax
-
-from chaos_pinns.dataloading import TrainLoader, ValidationLoader, split_data
-from chaos_pinns.models import MLP
-from chaos_pinns.training import train
+from pinnster.dataloading import TrainLoader, ValidationLoader, split_data
+from pinnster.model import MLP
+from pinnster.training import train
 
 
 @dataclass
