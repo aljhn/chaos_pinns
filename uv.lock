@@ -25,26 +25,23 @@ dependencies = [
     { name = "pinnster" },
 ]
 
-[package.optional-dependencies]
-gpu = [
-    { name = "jax", extra = ["cuda13"] },
-]
-
 [package.dev-dependencies]
 dev = [
     { name = "ruff" },
 ]
+gpu = [
+    { name = "jax", extra = ["cuda13"] },
+]
 
 [package.metadata]
 requires-dist = [
-    { name = "jax", extras = ["cuda13"], marker = "extra == 'gpu'", specifier = ">=0.11.2" },
     { name = "matplotlib", specifier = ">=3.11.2" },
     { name = "pinnster", git = "https://github.com/aljhn/pinnster.git" },
 ]
-provides-extras = ["gpu"]
 
 [package.metadata.requires-dev]
 dev = [{ name = "ruff", specifier = ">=0.17.0" }]
+gpu = [{ name = "jax", extras = ["cuda13"], specifier = ">=0.11.2" }]
 
 [[package]]
 name = "contourpy"

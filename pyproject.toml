@@ -12,14 +12,12 @@ dependencies = [
     "pinnster",
 ]
 
-[project.optional-dependencies]
-gpu = [
-    "jax[cuda13]>=0.11.2",
-]
-
 [dependency-groups]
 dev = [
     "ruff>=0.17.0",
+]
+gpu = [
+    "jax[cuda13]>=0.11.2",
 ]
 
 [tool.uv]
